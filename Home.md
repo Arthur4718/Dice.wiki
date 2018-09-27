@@ -1,0 +1,7 @@
+Dice App. 
+
+A simple dice app for you to use in your D&D sessions. It showcases some features of Android Studio like :
+
+* Constraint layouts and guidelines
+* Support to multiple screen sizes.
+* Supoort to landscape mode.
