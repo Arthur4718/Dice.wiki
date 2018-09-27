@@ -2,7 +2,7 @@ App.
 
 A simple dice app for you to use in your D&D sessions. It showcases some features of Android Studio like :
 
-![](https://postimg.cc/7GtqK88y][img]https://i.postimg.cc/7GtqK88y/Screen_Shot_2018-09-26_at_22.14.05.png)
+https://postimg.cc/7GtqK88y][img]https://i.postimg.cc/7GtqK88y/Screen_Shot_2018-09-26_at_22.14.05.png
 
 * Constraint layouts and guidelines
 * Support to multiple screen sizes.
